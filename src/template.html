@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="./fonts/Roboto-VariableFont_wdth,wght.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <title>To Do List</title>
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1 class="header-title">Home</h1>
+            <div id="header-buttons">
+                <button id="create">+ Create Project</button>
+                <button id="add">+ Add Task</button>
+            </div>
+        </header>
+        <nav id="side-bar">
+            <h1 id="side-bar-title"><img src="./icons/lists_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="list icon"> To Do List</h1>
+            <h2>Task Priorities</h2>
+            <ul id="priority-list">
+                <li class="all-priorities">All tasks</li>
+                <li class="low-section">Low</li>
+                <li class="medium-section">Medium</li>
+                <li class="high-section">High</li>
+            </ul>
+            <h2>Projects</h2>
+            <ul id="project-list">
+            </ul>
+        </nav>
+        <div id="content">
+            <div class="task">
+                <div id="task-description">
+                    <div class="low"></div>
+                    <div id="task-details">
+                        <h1 id="task-title">Laundry</h1>
+                        <p id="description">Finish the laundry</p>
+                        <p id="due-date">11/24/2025 | 8 days</p>
+                    </div>
+                </div>
+                <img src="./icons/delete_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="delete icon" class="delete-task">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
